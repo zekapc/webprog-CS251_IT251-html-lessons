@@ -169,6 +169,13 @@
         </div>
 
     </div>
+ <button id="domBtn">Click Me</button>
+<p id="domText">Welcome to my profile!</p>
 
+<script>
+  document.getElementById("domBtn").addEventListener("click", function() {
+    document.getElementById("domText").innerHTML = "JavaScript HTML DOM is working!";
+  });
+</script>
 </body>
 </html>
