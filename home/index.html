@@ -7,7 +7,8 @@
             background-color: purple;
             font-family: Arial, sans-serif;
             display: flex;
-            justify-content: center;
+            flex-direction: column;
+            align-items: center;
             padding: 20px;
             margin: 0;
         }
@@ -92,6 +93,20 @@
             height: auto;
             border-radius: 6px;
         }
+
+        #domBtn {
+            background-color: purple;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        #domBtn:hover {
+            background-color: #4a0072;
+        }
     </style>
 </head>
 <body>
@@ -111,7 +126,7 @@
 
         <div class="card" id="about">
             <h3>About Me (Zeki Quiboloy)</h3>
-            <p>I study at Asia Pacific College, currently in my 1st year of college pursuing a Bachelor of Science in Computer Science with a specialization in Cybersecurity and Forensics[cite: 3, 7].</p>
+            <p>I study at Asia Pacific College, currently in my 2nd year of college pursuing a Bachelor of Science in Computer Science with a specialization in Cybersecurity and Forensics.</p>
         </div>
 
         <div class="card" id="education">
@@ -122,20 +137,20 @@
                     <th>Details</th>
                 </tr>
                 <tr>
-                    <td><strong>Asia Pacific College</strong> (1st Year - Present)[cite: 3, 7]</td>
-                    <td>Bachelor of Science in Computer Science (Cybersecurity and Forensics)[cite: 3, 7]</td>
+                    <td><strong>Asia Pacific College</strong> (2nd Year - Present)</td>
+                    <td>Bachelor of Science in Computer Science (Cybersecurity and Forensics)</td>
                 </tr>
                 <tr>
-                    <td><strong>Centro Escolar University (CEU) Makati</strong> (Grade 11 - 12)[cite: 3, 7]</td>
-                    <td>Senior High School – STEM Track[cite: 3, 7]</td>
+                    <td><strong>Centro Escolar University (CEU) Makati</strong> (Grade 11 - 12)</td>
+                    <td>Senior High School – STEM Track</td>
                 </tr>
                 <tr>
-                    <td><strong>St. John Paul II Academy</strong> (Grade 2 - Grade 10)[cite: 3, 7]</td>
-                    <td>With Honors[cite: 3, 7]</td>
+                    <td><strong>St. John Paul II Academy</strong> (Grade 2 - Grade 10)</td>
+                    <td>With Honors</td>
                 </tr>
                 <tr>
-                    <td><strong>Rising Achievers Academy</strong> (Preschool – Grade 1)[cite: 3, 7]</td>
-                    <td>With Honors[cite: 3, 7]</td>
+                    <td><strong>Rising Achievers Academy</strong> (Preschool – Grade 1)</td>
+                    <td>With Honors</td>
                 </tr>
             </table>
         </div>
@@ -144,22 +159,22 @@
         <div class="grid-row" id="details">
             <div class="card">
                 <h3>Course</h3>
-                <p>Computer Science with specialization in Cybersecurity and Forensics[cite: 7].</p>
+                <p>Computer Science with specialization in Cybersecurity and Forensics.</p>
             </div>
             <div class="card">
                 <h3>Experience</h3>
-                <p>Freelance and Aventus[cite: 7].</p>
+                <p>Freelance and Academic Projects.</p>
             </div>
             <div class="card">
                 <h3>Interests</h3>
-                <p>Sports, Video Games, Coding[cite: 7].</p>
+                <p>Sports, Video Games, Coding.</p>
             </div>
         </div>
 
         <div class="card" id="goal">
             <h3>Goals in Life</h3>
             <ol>
-                <li>My goal is for my family and the people in my life to never worry about their needs[cite: 7].</li>
+                <li>My goal is for my family and the people in my life to never worry about their needs.</li>
             </ol>
         </div>
 
@@ -169,6 +184,7 @@
         </div>
 
         <div class="card" style="text-align: center;">
+            <h3>Interactive DOM Demo</h3>
             <button id="domBtn">Click Me</button>
             <p id="domText">Welcome to my profile!</p>
         </div>
