@@ -102,4 +102,321 @@
         header h1 {
             font-size: 2rem;
             margin-bottom: 10px;
-            letter-spacing:
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 12px;
+        }
+
+        .nav-links a {
+            color: var(--header-text);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            padding: 4px 8px;
+            border-radius: 6px;
+        }
+
+        .nav-links a:hover {
+            background-color: rgba(255, 255, 255, 0.15);
+        }
+
+        /* Profile Hero Card */
+        .profile-card {
+            display: flex;
+            align-items: center;
+            background-color: var(--card-bg);
+            border: 2px solid var(--border-color);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 25px;
+            gap: 20px;
+            transition: var(--transition);
+        }
+
+        .profile-card:hover {
+            border-color: var(--accent-color);
+            box-shadow: 0 4px 12px rgba(168, 85, 247, 0.15);
+        }
+
+        .profile-img-container {
+            flex-shrink: 0;
+            width: 130px;
+            height: 130px;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 3px solid var(--accent-color);
+        }
+
+        .profile-img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .profile-info h3 {
+            font-size: 1.4rem;
+            margin-bottom: 6px;
+            color: var(--text-color);
+        }
+
+        .profile-info p {
+            font-size: 0.95rem;
+            line-height: 1.5;
+            color: var(--text-color);
+            opacity: 0.9;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: white;
+            font-size: 0.75rem;
+            padding: 3px 10px;
+            border-radius: 12px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        /* Section Styling */
+        .section-box {
+            background-color: var(--card-bg);
+            border: 2px solid var(--border-color);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+
+        .section-box h2 {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+
+        /* Grid Layout for Small Cards */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        .sub-card {
+            background-color: var(--card-bg);
+            border: 2px solid var(--border-color);
+            border-radius: 12px;
+            padding: 18px;
+            transition: var(--transition);
+        }
+
+        .sub-card:hover {
+            transform: translateY(-3px);
+            border-color: var(--accent-color);
+        }
+
+        .sub-card h3 {
+            font-size: 1.05rem;
+            color: var(--accent-color);
+            margin-bottom: 8px;
+        }
+
+        .sub-card p {
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+
+        /* Tables */
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 5px;
+            text-align: left;
+            font-size: 0.95rem;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            border: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: var(--table-header);
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+
+        /* Gallery Grid */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery-item {
+            border-radius: 10px;
+            overflow: hidden;
+            border: 2px solid var(--border-color);
+            height: 200px;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-item img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .profile-card {
+                flex-direction: column;
+                text-align: center;
+            }
+            .main-container {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <!-- Top Bar for Interactive Theme Toggle -->
+        <div class="top-bar">
+            <button class="theme-btn" onclick="toggleTheme()">☀️ Toggle Bright Mode</button>
+        </div>
+
+        <!-- Header -->
+        <header>
+            <h1>Personal Profile Web page</h1>
+            <div class="nav-links">
+                <a href="#about">About Me</a>
+                <a href="#education">Education</a>
+                <a href="#details">Details</a>
+                <a href="#goals">Goals</a>
+                <a href="#gallery">Picture Gallery</a>
+            </div>
+        </header>
+
+        <!-- Profile Hero Section -->
+        <div class="profile-card" id="about">
+            <div class="profile-img-container">
+                <!-- Direct Facebook Image URL -->
+                <img src="https://scontent.fmnl4-1.fna.fbcdn.net/v/t39.30808-6/899613709_2310007849540784_5164204051800213757_n.avif?stp=cp6_dst-jpg_tt6&cstp=mx1280x1280&ctp=s1280x1280&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeELhWs9CTNfbjkGiwVY0ssph-fyq7Sk5l6H5_KrtKTmXqDh0EuGdv0gM5zLGFkKfabtuUrW0twtGP-76EnAEXEn&_nc_ohc=Nnez0VORyiIQ7kNvwFPeNUU&_nc_oc=AdqSUbz9F-ekOltITKLTrWV8kePMUYadDvQSgeBnGIifs6soR4am7B9o3JedLy97k-RkqtI1wjzabPGPtMHwrh3T&_nc_zt=23&_nc_ht=scontent.fmnl4-1.fna&_nc_gid=nOOWnvHbhaPzlOZJ61ZFQw&_nc_ss=7b3a8&oh=00_AQXSJzTfg-lDWAGGxqDbuPc8XM3fVkN88lNjL6320BdW-w&oe=6B1CBA98" alt="Zeki Quiboloy Profile Picture">
+            </div>
+            <div class="profile-info">
+                <span class="tag">BSCS Cybersecurity & Forensics</span>
+                <h3>Zeki Quiboloy</h3>
+                <p>I study at Asia Pacific College, currently in my 2nd year of college pursuing a Bachelor of Science in Computer Science with a specialization in Cybersecurity and Forensics.</p>
+            </div>
+        </div>
+
+        <!-- Education / Achievements Section -->
+        <div class="section-box" id="education">
+            <h2>Education / Achievements</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>School / Level</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Asia Pacific College</strong> (2nd Year - Present)</td>
+                            <td>Bachelor of Science in Computer Science (Cybersecurity and Forensics)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Centro Escolar University (CEU) Makati</strong> (Grade 11 - 12)</td>
+                            <td>Senior High School – STEM Track</td>
+                        </tr>
+                        <tr>
+                            <td><strong>St. John Paul II Academy</strong> (Grade 2 - Grade 10)</td>
+                            <td>With Honors</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Rising Achievers Academy</strong> (Preschool – Grade 1)</td>
+                            <td>With Honors</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- 3-Column Highlights Grid -->
+        <div class="grid-3" id="details">
+            <div class="sub-card">
+                <h3>Course Focus</h3>
+                <p>Computer Science with specialization in Cybersecurity and Forensics.</p>
+            </div>
+            <div class="sub-card">
+                <h3>Experience</h3>
+                <p>Freelance and Academic Projects, Git workflows, and Java/Web development.</p>
+            </div>
+            <div class="sub-card">
+                <h3>Interests</h3>
+                <p>Sports, Video Games, Coding, Music, and Gym training.</p>
+            </div>
+        </div>
+
+        <!-- Goals in Life Section -->
+        <div class="section-box" id="goals">
+            <h2>Goals in Life</h2>
+            <p style="padding-left: 5px; line-height: 1.6;">1. My goal is for my family and the people in my life to never worry about their needs.</p>
+        </div>
+
+        <!-- Picture Gallery Section -->
+        <div class="section-box" id="gallery">
+            <h2>Picture Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=600&q=80" alt="Basketball Hoop">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80" alt="Coding Setup">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interactive JavaScript for Theme Toggling -->
+    <script>
+        function toggleTheme() {
+            document.body.classList.toggle('light-mode');
+            
+            if (document.body.classList.contains('light-mode')) {
+                localStorage.setItem('theme', 'light');
+                document.querySelector('.theme-btn').textContent = '🌙 Toggle Dark Mode';
+            } else {
+                localStorage.setItem('theme', 'dark');
+                document.querySelector('.theme-btn').textContent = '☀️ Toggle Bright Mode';
+            }
+        }
+
+        // Check for saved preference on load
+        window.addEventListener('DOMContentLoaded', () => {
+            if (localStorage.getItem('theme') === 'light') {
+                document.body.classList.add('light-mode');
+                document.querySelector('.theme-btn').textContent = '🌙 Toggle Dark Mode';
+            }
+        });
+    </script>
+</body>
+</html>
